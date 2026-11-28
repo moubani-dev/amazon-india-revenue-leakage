@@ -1,0 +1,4 @@
+comparison,method,group_1,group_1_leakage_rate_pct,group_2,group_2_leakage_rate_pct,statistic,degrees_of_freedom,p_value,effect_size_cramers_v,odds_ratio_group1_vs_group2,minimum_expected_count,holm_adjusted_p_value,significant_after_holm_005
+Fulfilment vs leakage,Chi-square,Amazon,6.278151897605137,Merchant,5.384830817017593,38.4546066268556,1.0,5.604214121336365e-10,0.01726758173271911,,2359.013731982104,1.6812642364009094e-09,True
+B2B status vs leakage,Chi-square,0,6.018048681478243,1,4.247990815154994,4.4928703322863965,1.0,0.03403648411439017,0.005902272768019223,,52.31308298893533,0.03403648411439017,True
+Sales channel vs leakage,Fisher exact,Amazon.in,6.011098606853196,Non-Amazon,0.8064516129032258,,,0.007274986738271328,,0.1271210904491227,,0.014549973476542657,True
