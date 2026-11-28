@@ -1,0 +1,7 @@
+category,model,MAPE_percent,nonzero_test_days,test_days,training_end,validation_start,validation_end
+Set,7-Day Moving Average,12.274428686986973,14,14,2022-06-08,2022-06-09,2022-06-22
+Set,Holt-Winters,16.49687545238266,14,14,2022-06-08,2022-06-09,2022-06-22
+kurta,7-Day Moving Average,10.356421237309435,14,14,2022-06-08,2022-06-09,2022-06-22
+kurta,Holt-Winters,17.6161490690371,14,14,2022-06-08,2022-06-09,2022-06-22
+Western Dress,7-Day Moving Average,52.505167628646454,14,14,2022-06-08,2022-06-09,2022-06-22
+Western Dress,Holt-Winters,61.288256684755225,14,14,2022-06-08,2022-06-09,2022-06-22

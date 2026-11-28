@@ -1,0 +1,85 @@
+date,category,model,forecast_units
+2022-06-30,Set,7-Day Moving Average,103.29
+2022-06-30,Set,Holt-Winters,83.3
+2022-07-01,Set,7-Day Moving Average,102.74
+2022-07-01,Set,Holt-Winters,82.21
+2022-07-02,Set,7-Day Moving Average,102.27
+2022-07-02,Set,Holt-Winters,87.63
+2022-07-03,Set,7-Day Moving Average,101.84
+2022-07-03,Set,Holt-Winters,109.38
+2022-07-04,Set,7-Day Moving Average,101.7
+2022-07-04,Set,Holt-Winters,96.71
+2022-07-05,Set,7-Day Moving Average,101.94
+2022-07-05,Set,Holt-Winters,97.13
+2022-07-06,Set,7-Day Moving Average,102.13
+2022-07-06,Set,Holt-Winters,98.21
+2022-07-07,Set,7-Day Moving Average,102.27
+2022-07-07,Set,Holt-Winters,87.78
+2022-07-08,Set,7-Day Moving Average,102.13
+2022-07-08,Set,Holt-Winters,86.7
+2022-07-09,Set,7-Day Moving Average,102.04
+2022-07-09,Set,Holt-Winters,92.12
+2022-07-10,Set,7-Day Moving Average,102.01
+2022-07-10,Set,Holt-Winters,113.87
+2022-07-11,Set,7-Day Moving Average,102.03
+2022-07-11,Set,Holt-Winters,101.2
+2022-07-12,Set,7-Day Moving Average,102.08
+2022-07-12,Set,Holt-Winters,101.62
+2022-07-13,Set,7-Day Moving Average,102.1
+2022-07-13,Set,Holt-Winters,102.7
+2022-06-30,kurta,7-Day Moving Average,97.91
+2022-06-30,kurta,Holt-Winters,83.11
+2022-07-01,kurta,7-Day Moving Average,97.92
+2022-07-01,kurta,Holt-Winters,80.69
+2022-07-02,kurta,7-Day Moving Average,97.81
+2022-07-02,kurta,Holt-Winters,95.94
+2022-07-03,kurta,7-Day Moving Average,97.64
+2022-07-03,kurta,Holt-Winters,111.36
+2022-07-04,kurta,7-Day Moving Average,97.71
+2022-07-04,kurta,Holt-Winters,106.45
+2022-07-05,kurta,7-Day Moving Average,97.57
+2022-07-05,kurta,Holt-Winters,102.36
+2022-07-06,kurta,7-Day Moving Average,97.62
+2022-07-06,kurta,Holt-Winters,99.28
+2022-07-07,kurta,7-Day Moving Average,97.74
+2022-07-07,kurta,Holt-Winters,87.12
+2022-07-08,kurta,7-Day Moving Average,97.71
+2022-07-08,kurta,Holt-Winters,84.71
+2022-07-09,kurta,7-Day Moving Average,97.68
+2022-07-09,kurta,Holt-Winters,99.96
+2022-07-10,kurta,7-Day Moving Average,97.67
+2022-07-10,kurta,Holt-Winters,115.38
+2022-07-11,kurta,7-Day Moving Average,97.67
+2022-07-11,kurta,Holt-Winters,110.47
+2022-07-12,kurta,7-Day Moving Average,97.67
+2022-07-12,kurta,Holt-Winters,106.38
+2022-07-13,kurta,7-Day Moving Average,97.68
+2022-07-13,kurta,Holt-Winters,103.3
+2022-06-30,Western Dress,7-Day Moving Average,56.01
+2022-06-30,Western Dress,Holt-Winters,54.58
+2022-07-01,Western Dress,7-Day Moving Average,56.38
+2022-07-01,Western Dress,Holt-Winters,58.41
+2022-07-02,Western Dress,7-Day Moving Average,56.57
+2022-07-02,Western Dress,Holt-Winters,61.41
+2022-07-03,Western Dress,7-Day Moving Average,56.76
+2022-07-03,Western Dress,Holt-Winters,64.16
+2022-07-04,Western Dress,7-Day Moving Average,56.73
+2022-07-04,Western Dress,Holt-Winters,64.99
+2022-07-05,Western Dress,7-Day Moving Average,56.68
+2022-07-05,Western Dress,Holt-Winters,67.32
+2022-07-06,Western Dress,7-Day Moving Average,56.54
+2022-07-06,Western Dress,Holt-Winters,68.83
+2022-07-07,Western Dress,7-Day Moving Average,56.52
+2022-07-07,Western Dress,Holt-Winters,58.22
+2022-07-08,Western Dress,7-Day Moving Average,56.6
+2022-07-08,Western Dress,Holt-Winters,62.05
+2022-07-09,Western Dress,7-Day Moving Average,56.63
+2022-07-09,Western Dress,Holt-Winters,65.06
+2022-07-10,Western Dress,7-Day Moving Average,56.64
+2022-07-10,Western Dress,Holt-Winters,67.81
+2022-07-11,Western Dress,7-Day Moving Average,56.62
+2022-07-11,Western Dress,Holt-Winters,68.64
+2022-07-12,Western Dress,7-Day Moving Average,56.6
+2022-07-12,Western Dress,Holt-Winters,70.97
+2022-07-13,Western Dress,7-Day Moving Average,56.59
+2022-07-13,Western Dress,Holt-Winters,72.47
