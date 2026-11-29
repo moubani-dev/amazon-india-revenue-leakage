@@ -100,11 +100,8 @@ def load_inventory():
 
 @st.cache_data
 def load_pricing():
-    with sqlite3.connect(DB_PATH) as conn:
-        return pd.read_sql_query(
-            "SELECT * FROM marketplace_price_reference",
-            conn
-        )
+    pricing_path = DATA_DIR / "marketplace_price_reference.csv"
+    return pd.read_csv(pricing_path)
 
 
 @st.cache_resource
