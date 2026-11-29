@@ -1,41 +1,111 @@
 # Amazon India — Revenue Leakage & Profitability Command Center
 
-An end-to-end business analytics project that investigates potential revenue leakage, inventory efficiency, marketplace pricing differences and operational risk in Amazon India sales data using **Python, SQL, Machine Learning and Streamlit**.
+**An end-to-end business analytics and intelligence solution for identifying potential revenue leakage, evaluating inventory efficiency, analysing marketplace pricing, and assessing operational risk.**
 
-## Project Overview
+<p align="center">
+  <a href="https://amazon-india-revenue-leakage-f5mvn6famvzk3eiw8tgurz.streamlit.app/">
+    <img src="https://img.shields.io/badge/Explore-Live%20Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Dashboard"/>
+  </a>
+  <a href="https://github.com/moubani-dev/amazon-india-revenue-leakage">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository"/>
+  </a>
+</p>
 
-Revenue leakage can arise from cancellations, returns, delivery exceptions, inventory inefficiencies and pricing differences.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-SQLite-003B57?logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-Scikit--learn-F7931E?logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dashboard-Streamlit-FF4B4B?logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Visualization-Plotly-3F4F75?logo=plotly&logoColor=white" />
+</p>
 
-This project builds an analytics command center to help identify potential leakage patterns, understand operational performance and support data-driven business decisions.
+---
 
-### Objectives
+## 1. Project Overview
 
-- Audit and clean raw sales data.
-- Design a structured analytical database.
-- Identify potential revenue leakage and its contributing outcomes.
-- Analyse product, geography and inventory performance.
-- Compare marketplace pricing.
-- Develop a predictive risk model.
+Revenue leakage is a critical business challenge that can emerge from order cancellations, returns, delivery exceptions, inefficient inventory allocation, and marketplace pricing inconsistencies.
+
+The **Amazon India Revenue Leakage & Profitability Command Center** is an end-to-end analytics project designed to investigate these operational and commercial patterns using historical sales data.
+
+The solution combines data engineering, SQL analytics, statistical analysis, machine learning, forecasting, and interactive business intelligence into a unified analytical workflow.
+
+The objective is to transform raw transactional data into actionable insights that can support operational reviews, inventory decisions, pricing investigations, and risk prioritisation.
+
+### Business Objectives
+
+- Perform data cleaning, validation, and quality auditing.
+- Design a structured analytical database using SQLite.
+- Identify and quantify potential revenue leakage exposure.
+- Analyse sales, product, and geographic performance.
+- Evaluate inventory efficiency and identify dead-stock candidates.
+- Investigate marketplace pricing differences.
+- Develop a machine learning model for historical order-risk classification.
 - Forecast short-term delivered-unit trends.
-- Test selected business hypotheses statistically.
-- Present insights through an interactive Streamlit dashboard.
+- Validate selected business hypotheses using statistical tests.
+- Communicate findings through an interactive Streamlit dashboard.
 
-## Technology Stack
+## 2. Technology Stack
 
-| Area | Tools |
+| Category | Technologies |
 |---|---|
 | Programming | Python |
-| Data analysis | Pandas, NumPy |
+| Data Manipulation | Pandas, NumPy |
 | Database | SQLite |
-| Query language | SQL |
-| Visualisation | Plotly |
-| Dashboard | Streamlit |
+| Query Language | SQL |
+| Data Visualisation | Plotly |
+| Dashboard Development | Streamlit |
 | Machine Learning | Scikit-learn |
-| Forecasting | Statsmodels |
-| Statistical testing | SciPy |
-| Data formats | CSV, Parquet |
+| Time-Series Forecasting | Statsmodels |
+| Statistical Analysis | SciPy |
+| Data Storage | CSV, Parquet |
+| Version Control | Git, GitHub |
 
-## Project Structure
+## 3. Project Architecture
+
+The project follows a structured analytical workflow:
+
+```text
+                RAW SALES DATA
+                      |
+                      v
+             DATA QUALITY AUDIT
+                      |
+                      v
+                DATA CLEANING
+                      |
+                      v
+             PROCESSED DATASETS
+                      |
+                      v
+              SQLITE DATABASE
+                      |
+          +-----------+-----------+
+          |           |           |
+          v           v           v
+       SQL          Python      Statistical
+     Analytics     Analytics     Testing
+          |           |           |
+          +-----------+-----------+
+                      |
+                      v
+             ADVANCED ANALYTICS
+                      |
+          +-----------+-----------+
+          |           |           |
+          v           v           v
+       Machine    Forecasting   Inventory &
+       Learning                 Pricing Analysis
+          |           |           |
+          +-----------+-----------+
+                      |
+                      v
+              STREAMLIT DASHBOARD
+                      |
+                      v
+              BUSINESS INSIGHTS
+```
+
+## 4. Repository Structure
 
 ```text
 amazon-india-revenue-leakage/
@@ -71,185 +141,253 @@ amazon-india-revenue-leakage/
 └── README.md
 ```
 
-*The structure above highlights key project files; additional supporting files may also be present.*
+*The structure highlights the primary project components. Additional supporting files and model artifacts may also be present.*
 
-## Key Findings
+## 5. Key Analytical Findings
 
-### 1. Data Cleaning
+### 5.1 Data Cleaning & Quality Assessment
 
-- 128,975 original records.
-- 6 exact duplicate records removed.
-- 128,969 records retained after cleaning.
-- Data quality checks and cleaning decisions documented.
+The initial dataset contained 128,975 records.
 
-### 2. Potential Revenue Leakage
+| Data Quality Metric | Result |
+|---|---:|
+| Original Records | 128,975 |
+| Exact Duplicates Removed | 6 |
+| Final Records | 128,969 |
 
-<escape>₹</escape>51.17 lakh in estimated potential leakage exposure across 7,746 flagged order lines.
+Data validation and cleaning decisions were documented to improve consistency and analytical reliability.
 
-The analysis identifies:
-- Cancelled orders with positive recorded quantity.
+### 5.2 Potential Revenue Leakage Analysis
+
+<details>
+<summary><strong>Key result: ₹51.17 lakh in estimated potential leakage exposure</strong></summary>
+
+The analysis identified **7,746 flagged order lines**, representing approximately ₹51.17 lakh in potential exposure based on recorded order amounts and outcome classifications.
+
+The analysis covered:
+
+- Cancelled orders with positive recorded quantities.
 - Returns and rejections.
 - Delivery exceptions.
 
-**Important:** This is a potential exposure measure based on recorded order amounts and outcome classifications. It does not establish confirmed cash loss, refund amounts or unrecovered revenue.
+The objective was to identify transactions requiring further operational investigation and quantify their associated recorded value.
 
-### 3. Inventory Analysis
+**Financial interpretation:** This figure represents potential leakage exposure, not confirmed financial loss. The dataset does not independently establish payment settlement, refund amounts, or unrecovered revenue.
 
-- 9,165 SKUs analysed.
-- 242,037 recorded stock units.
-- 4,616 dead-stock candidates identified using positive stock and zero recorded delivered units.
-- ABC classification based on delivered revenue.
-- Historical stock-cover estimates calculated.
+</details>
 
-### 4. Marketplace Pricing Analysis
+### 5.3 Inventory Efficiency Analysis
 
-- 1,330 SKU-size combinations examined.
-- 1,293 SKUs had at least two valid marketplace prices.
-- 80 SKUs showed a price spread above 10%.
-- Maximum observed price spread: approximately 47.20%.
-
-The marketplace comparison is a separate reference analysis and is not a direct reconciliation against individual Amazon order lines.
-
-### 5. Predictive Risk Analysis
-
-A Logistic Regression model was developed to estimate order-line risk.
-
-| Metric | Result |
+| Inventory Metric | Result |
 |---|---:|
-| ROC-AUC | 0.9100 |
-| Precision | 98.79% |
-| Recall | 79.41% |
-| Accuracy | 94.08% |
+| SKUs Analysed | 9,165 |
+| Recorded Stock Units | 242,037 |
+| Dead-Stock Candidates | 4,616 |
 
-The model identifies patterns associated with historical leakage classifications. Its predictions should be treated as risk indicators, not proof of future financial loss.
+The inventory analysis includes:
 
-### 6. Demand Forecasting
+- Revenue-based ABC classification.
+- Historical stock-cover estimation.
+- Identification of products with positive stock and zero recorded delivered units.
+- Product-level inventory performance assessment.
 
-Two forecasting approaches were compared:
+Dead-stock candidates are indicators for further investigation, not confirmed obsolete inventory.
 
-- 7-day recursive moving average.
-- Additive Holt-Winters with weekly seasonality.
+### 5.4 Marketplace Pricing Analysis
 
-The moving-average model achieved the lower validation MAPE for all three analysed categories:
+| Pricing Metric | Result |
+|---|---:|
+| SKU-Size Combinations Examined | 1,330 |
+| SKUs with at Least Two Valid Prices | 1,293 |
+| SKUs with Price Spread Above 10% | 80 |
+| Maximum Observed Price Spread | 47.20% |
 
-| Category | Moving Average MAPE |
+The pricing analysis examines marketplace price differences across available reference data.
+
+It helps identify products with significant observed price variation and potential pricing inconsistencies.
+
+**Scope limitation:** Marketplace reference prices are analysed separately and are not directly reconciled against individual Amazon order lines. The analysis should not be interpreted as verified order-level margin or current marketplace pricing.
+
+### 5.5 Predictive Risk Analysis
+
+A Logistic Regression classification pipeline was developed using Scikit-learn to evaluate historical order-line risk.
+
+**Model evaluation results:**
+
+| Evaluation Metric | Result |
+|---|---:|
+| ROC-AUC | **0.9100** |
+| Precision | **98.79%** |
+| Recall | **79.41%** |
+| Accuracy | **94.08%** |
+
+The model evaluates patterns associated with historical leakage classifications and helps prioritise potentially high-risk records for operational review.
+
+Its outputs are risk indicators based on historical data, not proof of future financial loss or causal relationships.
+
+### 5.6 Short-Term Forecasting
+
+Two forecasting approaches were evaluated:
+
+1. Seven-day recursive moving average.
+2. Additive Holt-Winters model with weekly seasonality.
+
+The models were compared using a chronological validation period.
+
+| Product Category | Moving Average MAPE |
 |---|---:|
 | Set | 12.27% |
 | Kurta | 10.36% |
 | Western Dress | 52.51% |
 
-Western Dress forecasts have substantially higher validation error and should be interpreted with caution.
+The moving-average approach achieved the lower validation MAPE across all three analysed categories.
 
-### 7. Statistical Hypothesis Testing
+The results indicate stronger short-term forecasting performance for Set and Kurta, while Western Dress has substantially higher prediction error and requires cautious interpretation.
 
-Three business hypotheses were tested using appropriate statistical methods, with Holm correction for multiple comparisons.
+### 5.7 Statistical Hypothesis Testing
 
-The analysis found statistically significant associations for:
-- Fulfilment type and leakage classification.
-- B2B status and leakage classification.
-- Sales channel and leakage classification.
+Three business hypotheses were evaluated using appropriate statistical tests, followed by Holm correction for multiple comparisons.
 
-These findings indicate associations, not causal relationships. The non-Amazon sales-channel group was small, so that comparison is exploratory.
+| Business Dimension | Statistical Method | Result |
+|---|---|---|
+| Fulfilment Type | Chi-square test | Significant association |
+| B2B Status | Chi-square test | Significant association |
+| Sales Channel | Fisher's exact test | Significant association |
 
-## Interactive Dashboard
+The analysis identified statistically significant associations between the selected business dimensions and historical leakage classification.
 
-The Streamlit dashboard contains six analytical sections:
+**Interpretation:** Statistical significance does not establish causation. The non-Amazon sales-channel group was small, making that comparison exploratory. Potential dependence between order lines is also a limitation.
 
-1. **Overview** — Business performance and key indicators.
-2. **Leakage Explorer** — Leakage patterns and outcome analysis.
-3. **Geography** — Geographic performance analysis.
-4. **Product & Inventory** — Product performance, ABC analysis and stock insights.
-5. **Pricing Parity** — Marketplace pricing comparisons.
-6. **Risk Predictor** — Predictive risk analysis and model insights.
+## 6. Interactive Business Intelligence Dashboard
 
-## Installation and Execution
+The project includes a six-section Streamlit dashboard that brings the analytical outputs together in a single interface.
+
+<p align="center">
+  <a href="https://amazon-india-revenue-leakage-f5mvn6famvzk3eiw8tgurz.streamlit.app/">
+    <img src="https://img.shields.io/badge/OPEN%20INTERACTIVE%20DASHBOARD-Launch%20Streamlit%20App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Launch Streamlit Dashboard"/>
+  </a>
+</p>
+
+| Dashboard Section | Analytical Focus |
+|---|---|
+| **Overview** | Business performance, key metrics, and high-level indicators |
+| **Leakage Explorer** | Potential leakage exposure and order-outcome analysis |
+| **Geography** | Geographic sales and performance patterns |
+| **Product & Inventory** | Product performance, ABC classification, and stock insights |
+| **Pricing Parity** | Marketplace pricing comparisons and price spreads |
+| **Risk Predictor** | Historical risk classification and model evaluation |
+
+The dashboard is designed to make complex analytical findings accessible through interactive visualisations and business-focused insights.
+
+## 7. Installation & Execution
 
 ### Prerequisites
 
 - Python 3.10 or later.
-- pip.
+- pip package manager.
 - Git.
 
-### 1. Clone the repository
+### Step 1 — Clone the Repository
 
 ```bash
 git clone https://github.com/moubani-dev/amazon-india-revenue-leakage.git
+
 cd amazon-india-revenue-leakage
 ```
 
-### 2. Create a virtual environment
+### Step 2 — Create a Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-Activate it on macOS or Linux:
+Activate the environment:
+
+**macOS / Linux**
 
 ```bash
 source .venv/bin/activate
 ```
 
-On Windows:
+**Windows**
 
 ```bash
 .venv\Scripts\activate
 ```
 
-### 3. Install dependencies
+### Step 3 — Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Run the dashboard
+### Step 4 — Launch the Dashboard
 
 ```bash
 streamlit run app/streamlit_app.py
 ```
 
-Open the local URL displayed in your terminal.
+Open the local URL displayed in your terminal to access the dashboard.
 
-**Data note:** The dashboard and analytical scripts depend on the project's processed data and database files. Ensure the required data files are available in their expected locations before running the application. Raw datasets may not be included in every repository distribution.
+**Data availability:** The application and analytical scripts require the relevant processed datasets, database tables, and model artifacts at their expected paths. Raw datasets and certain supporting artifacts may not be included in every repository distribution. Ensure the required files are available before running the application locally.
 
-## Important Limitations
+## 8. Business Recommendations
 
-- The analysis is based on historical datasets, not live Amazon operational data.
+Based on the analytical findings, the following actions are recommended for further investigation:
+
+1. **Review cancellation exposure:** Investigate cancelled orders with positive recorded quantities to validate transaction outcomes.
+2. **Monitor fulfilment performance:** Examine leakage classification patterns across fulfilment types and prioritise operational reviews.
+3. **Improve inventory allocation:** Investigate products with low historical demand and positive recorded stock.
+4. **Review pricing inconsistencies:** Prioritise SKUs with unusually high marketplace price spreads.
+5. **Introduce risk-based prioritisation:** Use model-generated risk scores to help focus operational investigation.
+6. **Monitor forecast reliability:** Evaluate forecasting errors by product category before using estimates in inventory planning.
+
+These recommendations are intended to support investigation and decision-making rather than replace financial reconciliation or operational verification.
+
+## 9. Project Deliverables
+
+| Deliverable | Description |
+|---|---|
+| Interactive Dashboard | Six-section Streamlit analytics application |
+| Data Quality Audit | Data validation and cleaning documentation |
+| Analytical Database | SQLite database and structured SQL queries |
+| Leakage Analysis | Potential exposure and outcome-level investigation |
+| Inventory Analysis | ABC classification and historical stock-cover assessment |
+| Pricing Analysis | Marketplace price-spread comparison |
+| Predictive Analytics | Logistic Regression risk classification model |
+| Forecasting | Short-term delivered-unit forecasts and validation metrics |
+| Statistical Analysis | Hypothesis tests and multiple-testing correction |
+| Executive Summary | PDF report |
+| Project Presentation | PowerPoint presentation |
+
+## 10. Analytical Limitations & Assumptions
+
+To ensure responsible interpretation of the findings, the following limitations should be considered:
+
+- The analysis uses historical datasets and does not represent live Amazon operational data.
 - Potential leakage exposure is not equivalent to confirmed financial loss.
+- Payment settlement, refund amounts, and unrecovered revenue cannot be independently verified from the available data.
 - Marketplace price comparisons are not direct order-level margin calculations.
-- Inventory stock-cover estimates use historical delivered demand, not live demand forecasts.
-- Predictive model performance reflects the evaluated historical holdout dataset and may change on new data.
-- Statistical significance does not establish causation.
-- Forecast accuracy varies considerably by product category.
+- Inventory stock-cover estimates are based on historical delivered demand rather than live demand forecasts.
+- Predictive model performance reflects the evaluated historical holdout dataset and may differ on new data.
+- Statistical associations do not establish causal relationships.
+- The non-Amazon sales-channel sample is small and should be interpreted cautiously.
+- Forecast performance varies significantly across product categories.
 
-## Business Recommendations
-
-1. Investigate cancelled orders with positive recorded quantities.
-2. Review return and rejection patterns across fulfilment types.
-3. Prioritise inventory reviews for products with low historical demand.
-4. Investigate SKUs with unusually high marketplace price differences.
-5. Use predictive risk scores to prioritise operational reviews.
-6. Monitor forecasting error before using predictions for inventory decisions.
-
-## Project Deliverables
-
-- Interactive Streamlit analytics dashboard.
-- Data cleaning and quality audit.
-- SQLite analytical database and SQL queries.
-- Inventory and pricing analysis.
-- Predictive risk model.
-- Short-term forecasting analysis.
-- Statistical hypothesis testing.
-- Executive summary PDF.
-- Project presentation.
-
-## Author
+## 11. Author & Project Information
 
 **Moubani Das**
 
-GitHub: [@moubani-dev](https://github.com/moubani-dev)
+Aspiring Data Analyst | Electronics & Telecommunication Engineering Student
 
-Repository: [Amazon India — Revenue Leakage & Profitability Command Center](https://github.com/moubani-dev/amazon-india-revenue-leakage)
+- GitHub: [@moubani-dev](https://github.com/moubani-dev)
+- Project Repository: [Amazon India — Revenue Leakage & Profitability Command Center](https://github.com/moubani-dev/amazon-india-revenue-leakage)
+- Live Application: [Explore the Streamlit Dashboard](https://amazon-india-revenue-leakage-f5mvn6famvzk3eiw8tgurz.streamlit.app/)
 
 ---
 
-*This project was developed as an end-to-end business analytics case study, combining data engineering, descriptive analytics, predictive modelling and business intelligence.*
+<p align="center">
+  <strong>Turning Transactional Data into Business Intelligence.</strong>
+  <br/>
+  <sub>An end-to-end business analytics case study combining data engineering, SQL, statistical analysis, predictive modelling, forecasting, and interactive business intelligence.</sub>
+</p>
