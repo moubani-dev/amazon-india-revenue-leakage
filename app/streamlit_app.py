@@ -28,12 +28,18 @@ ORDERS_PATH = DATA_DIR / "orders_clean.parquet"
 INVENTORY_PATH = DATA_DIR / "inventory_clean.parquet"
 MODEL_PATH = ROOT / "models" / "risk_model.joblib"
 
+
 st.set_page_config(
     page_title="Amazon India | Revenue Command Center",
     page_icon="📊",
     layout="wide",
     initial_sidebar_state="expanded"
 )
+
+st.write("DEBUG ROOT:", str(ROOT))
+st.write("DEBUG MODEL PATH:", str(MODEL_PATH))
+st.write("DEBUG MODEL EXISTS:", MODEL_PATH.exists())
+st.write("DEBUG MODELS DIR:", list((ROOT / "models").glob("*")) if (ROOT / "models").exists() else "Directory missing")
 
 st.markdown("""
 <style>
