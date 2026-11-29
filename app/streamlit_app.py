@@ -111,12 +111,14 @@ def load_pricing():
 
 
 @st.cache_resource
-def load_model():
-    if not MODEL_PATH.exists():
+def load_model(model_path: str, modified_time: float):
+    path = Path(model_path)
+
+    if not path.is_file():
         return None
 
     try:
-        return joblib.load(MODEL_PATH)
+        return joblib.load(path)
     except Exception as error:
         st.warning(
             f"Risk model could not be loaded: {error}. "
@@ -128,7 +130,10 @@ def load_model():
 df = load_orders()
 inventory = load_inventory()
 pricing = load_pricing()
-risk_model = load_model()
+risk_model = load_model(
+    str(MODEL_PATH),
+    MODEL_PATH.stat().st_mtime if MODEL_PATH.exists() else 0.0
+)
 
 
 # ---------------------------------------------------------
